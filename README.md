@@ -12,7 +12,7 @@
 > ### ⚠️ Project Status: Under Development
 > This project is currently in the **active development phase**. Some features like Payroll and detailed Reporting are currently being built and may not be fully functional yet.
 
-A Flask-based personal finance tracker with user authentication, transaction logging, and savings management.
+A Flask-based personal finance tracker with user authentication, transaction logging, authorization, and savings management.
 
 ## Status
 Currently in active development. 
